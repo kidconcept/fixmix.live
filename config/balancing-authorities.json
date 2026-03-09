@@ -1,0 +1,693 @@
+{
+  "AECI": {
+    "code": "AECI",
+    "eiaCode": "AECI",
+    "name": "Associated Electric Cooperative",
+    "type": "Utility",
+    "timezone": "America/New_York",
+    "hasPricing": false
+  },
+  "AVA": {
+    "code": "AVA",
+    "eiaCode": "AVA",
+    "name": "Avista Corporation",
+    "type": "Regional",
+    "timezone": "America/New_York",
+    "hasPricing": false
+  },
+  "AVRN": {
+    "code": "AVRN",
+    "eiaCode": "AVRN",
+    "name": "Avangrid Renewables",
+    "type": "Utility",
+    "timezone": "America/New_York",
+    "hasPricing": false
+  },
+  "AZPS": {
+    "code": "AZPS",
+    "eiaCode": "AZPS",
+    "name": "Arizona Public Service",
+    "type": "Utility",
+    "timezone": "America/Denver",
+    "hasPricing": false
+  },
+  "BANC": {
+    "code": "BANC",
+    "eiaCode": "BANC",
+    "name": "Balancing Authority of Northern California",
+    "type": "Utility",
+    "timezone": "America/New_York",
+    "hasPricing": false
+  },
+  "BPAT": {
+    "code": "BPAT",
+    "eiaCode": "BPAT",
+    "name": "Bonneville Power Administration",
+    "type": "Utility",
+    "timezone": "America/Los_Angeles",
+    "hasPricing": false
+  },
+  "CAL": {
+    "code": "CAL",
+    "eiaCode": "CAL",
+    "name": "California (WECC Region)",
+    "type": "Regional",
+    "timezone": "America/New_York",
+    "hasPricing": false
+  },
+  "CAR": {
+    "code": "CAR",
+    "eiaCode": "CAR",
+    "name": "Carolinas (SERC Region)",
+    "type": "Regional",
+    "timezone": "America/New_York",
+    "hasPricing": false
+  },
+  "CENT": {
+    "code": "CENT",
+    "eiaCode": "CENT",
+    "name": "Central (MISO Region)",
+    "type": "Utility",
+    "timezone": "America/New_York",
+    "hasPricing": false
+  },
+  "CHPD": {
+    "code": "CHPD",
+    "eiaCode": "CHPD",
+    "name": "Public Utility District No. 1 of Chelan County",
+    "type": "Utility",
+    "timezone": "America/New_York",
+    "hasPricing": false
+  },
+  "CAISO": {
+    "code": "CAISO",
+    "eiaCode": "CISO",
+    "name": "California ISO",
+    "type": "ISO",
+    "timezone": "America/Los_Angeles",
+    "hasPricing": true,
+    "gridStatusDataset": "caiso_lmp_real_time_15_min",
+    "zones": [
+      "TH_SP15_GEN-APND",
+      "TH_NP15_GEN-APND",
+      "TH_ZP26_GEN-APND"
+    ],
+    "representativeZone": "SP15"
+  },
+  "CPLE": {
+    "code": "CPLE",
+    "eiaCode": "CPLE",
+    "name": "Duke Energy Progress East",
+    "type": "Utility",
+    "timezone": "America/New_York",
+    "hasPricing": false
+  },
+  "CPLW": {
+    "code": "CPLW",
+    "eiaCode": "CPLW",
+    "name": "Duke Energy Progress West",
+    "type": "Utility",
+    "timezone": "America/New_York",
+    "hasPricing": false
+  },
+  "DEAA": {
+    "code": "DEAA",
+    "eiaCode": "DEAA",
+    "name": "Arlington Valley LLC",
+    "type": "Utility",
+    "timezone": "America/New_York",
+    "hasPricing": false
+  },
+  "DOPD": {
+    "code": "DOPD",
+    "eiaCode": "DOPD",
+    "name": "Public Utility District No. 1 of Douglas County",
+    "type": "Utility",
+    "timezone": "America/New_York",
+    "hasPricing": false
+  },
+  "DUK": {
+    "code": "DUK",
+    "eiaCode": "DUK",
+    "name": "Duke Energy Carolinas",
+    "type": "Regional",
+    "timezone": "America/New_York",
+    "hasPricing": false
+  },
+  "EPE": {
+    "code": "EPE",
+    "eiaCode": "EPE",
+    "name": "El Paso Electric Company",
+    "type": "Regional",
+    "timezone": "America/New_York",
+    "hasPricing": false
+  },
+  "ERCOT": {
+    "code": "ERCOT",
+    "eiaCode": "ERCO",
+    "name": "Electric Reliability Council of Texas",
+    "type": "ISO",
+    "timezone": "America/Chicago",
+    "hasPricing": true,
+    "gridStatusDataset": "ercot_lmp_by_settlement_point",
+    "zones": [
+      "LZ_AEN",
+      "LZ_CPS",
+      "LZ_HOUSTON",
+      "LZ_LCRA",
+      "LZ_NORTH",
+      "LZ_RAYBN",
+      "LZ_SOUTH",
+      "LZ_WEST"
+    ],
+    "representativeZone": "HB_HOUSTON"
+  },
+  "FLA": {
+    "code": "FLA",
+    "eiaCode": "FLA",
+    "name": "Florida (FRCC Region)",
+    "type": "Regional",
+    "timezone": "America/New_York",
+    "hasPricing": false
+  },
+  "FMPP": {
+    "code": "FMPP",
+    "eiaCode": "FMPP",
+    "name": "Florida Municipal Power Pool",
+    "type": "Utility",
+    "timezone": "America/New_York",
+    "hasPricing": false
+  },
+  "FPC": {
+    "code": "FPC",
+    "eiaCode": "FPC",
+    "name": "Duke Energy Florida",
+    "type": "Regional",
+    "timezone": "America/New_York",
+    "hasPricing": false
+  },
+  "FPL": {
+    "code": "FPL",
+    "eiaCode": "FPL",
+    "name": "Florida Power & Light",
+    "type": "Regional",
+    "timezone": "America/New_York",
+    "hasPricing": false
+  },
+  "GCPD": {
+    "code": "GCPD",
+    "eiaCode": "GCPD",
+    "name": "Public Utility District No. 2 of Grant County",
+    "type": "Utility",
+    "timezone": "America/New_York",
+    "hasPricing": false
+  },
+  "GRID": {
+    "code": "GRID",
+    "eiaCode": "GRID",
+    "name": "Gridforce Energy Management",
+    "type": "Utility",
+    "timezone": "America/New_York",
+    "hasPricing": false
+  },
+  "GVL": {
+    "code": "GVL",
+    "eiaCode": "GVL",
+    "name": "Gainesville Regional Utilities",
+    "type": "Regional",
+    "timezone": "America/New_York",
+    "hasPricing": false
+  },
+  "GWA": {
+    "code": "GWA",
+    "eiaCode": "GWA",
+    "name": "NaturEner Power Watch",
+    "type": "Regional",
+    "timezone": "America/New_York",
+    "hasPricing": false
+  },
+  "HGMA": {
+    "code": "HGMA",
+    "eiaCode": "HGMA",
+    "name": "New Harquahala Generating Company",
+    "type": "Utility",
+    "timezone": "America/New_York",
+    "hasPricing": false
+  },
+  "HST": {
+    "code": "HST",
+    "eiaCode": "HST",
+    "name": "City of Homestead",
+    "type": "Regional",
+    "timezone": "America/New_York",
+    "hasPricing": false
+  },
+  "IID": {
+    "code": "IID",
+    "eiaCode": "IID",
+    "name": "Imperial Irrigation District",
+    "type": "Regional",
+    "timezone": "America/New_York",
+    "hasPricing": false
+  },
+  "IPCO": {
+    "code": "IPCO",
+    "eiaCode": "IPCO",
+    "name": "Idaho Power Company",
+    "type": "Utility",
+    "timezone": "America/New_York",
+    "hasPricing": false
+  },
+  "ISONE": {
+    "code": "ISONE",
+    "eiaCode": "ISNE",
+    "name": "ISO New England",
+    "type": "ISO",
+    "timezone": "America/New_York",
+    "hasPricing": true,
+    "gridStatusDataset": "isone_lmp_real_time_hourly_final",
+    "zones": [
+      ".Z.MAINE",
+      ".Z.NEWHAMPSHIRE",
+      ".Z.VERMONT",
+      ".Z.CONNECTICUT",
+      ".Z.RHODEISLAND",
+      ".Z.SEMASS",
+      ".Z.WCMASS",
+      ".Z.NEMASSBOST"
+    ],
+    "representativeZone": ".H.INTERNAL_HUB"
+  },
+  "JEA": {
+    "code": "JEA",
+    "eiaCode": "JEA",
+    "name": "JEA (Jacksonville Electric Authority)",
+    "type": "Regional",
+    "timezone": "America/New_York",
+    "hasPricing": false
+  },
+  "LDWP": {
+    "code": "LDWP",
+    "eiaCode": "LDWP",
+    "name": "Los Angeles Department of Water and Power",
+    "type": "Utility",
+    "timezone": "America/Los_Angeles",
+    "hasPricing": false
+  },
+  "LGEE": {
+    "code": "LGEE",
+    "eiaCode": "LGEE",
+    "name": "Louisville Gas and Electric Company",
+    "type": "Utility",
+    "timezone": "America/Chicago",
+    "hasPricing": false
+  },
+  "MIDA": {
+    "code": "MIDA",
+    "eiaCode": "MIDA",
+    "name": "Mid-Atlantic (RFC Region)",
+    "type": "Utility",
+    "timezone": "America/New_York",
+    "hasPricing": false
+  },
+  "MIDW": {
+    "code": "MIDW",
+    "eiaCode": "MIDW",
+    "name": "Midwest (RFC Region)",
+    "type": "Utility",
+    "timezone": "America/New_York",
+    "hasPricing": false
+  },
+  "MISO": {
+    "code": "MISO",
+    "eiaCode": "MISO",
+    "name": "Midcontinent ISO",
+    "type": "ISO",
+    "timezone": "America/Chicago",
+    "hasPricing": true,
+    "gridStatusDataset": "miso_lmp_real_time_hourly_final",
+    "zones": [
+      "MISO.ILLINOIS.HUB",
+      "MISO.INDIANA.HUB",
+      "MISO.MICHIGAN.HUB",
+      "MISO.MINNESOTA.HUB",
+      "MISO.ARKANSAS.HUB",
+      "MISO.LOUISIANA.HUB",
+      "MISO.TEXAS.HUB"
+    ],
+    "representativeZone": "MISO.ILLINOIS"
+  },
+  "NE": {
+    "code": "NE",
+    "eiaCode": "NE",
+    "name": "Northeast (NPCC Region)",
+    "type": "Regional",
+    "timezone": "America/New_York",
+    "hasPricing": false
+  },
+  "NEVP": {
+    "code": "NEVP",
+    "eiaCode": "NEVP",
+    "name": "Nevada Power Company",
+    "type": "Utility",
+    "timezone": "America/New_York",
+    "hasPricing": false
+  },
+  "NW": {
+    "code": "NW",
+    "eiaCode": "NW",
+    "name": "Northwest (WECC Region)",
+    "type": "Regional",
+    "timezone": "America/New_York",
+    "hasPricing": false
+  },
+  "NWMT": {
+    "code": "NWMT",
+    "eiaCode": "NWMT",
+    "name": "NorthWestern Energy",
+    "type": "Utility",
+    "timezone": "America/New_York",
+    "hasPricing": false
+  },
+  "NY": {
+    "code": "NY",
+    "eiaCode": "NY",
+    "name": "New York (NPCC Region)",
+    "type": "Regional",
+    "timezone": "America/New_York",
+    "hasPricing": false
+  },
+  "NYISO": {
+    "code": "NYISO",
+    "eiaCode": "NYIS",
+    "name": "New York ISO",
+    "type": "ISO",
+    "timezone": "America/New_York",
+    "hasPricing": true,
+    "gridStatusDataset": "nyiso_lmp_real_time_hourly",
+    "zones": [
+      "CAPITL",
+      "CENTRL",
+      "DUNWOD",
+      "GENESE",
+      "H Q",
+      "HUD VL",
+      "LONGIL",
+      "MHK VL",
+      "MILLWD",
+      "N.Y.C.",
+      "NORTH",
+      "NPX",
+      "O H",
+      "PJM",
+      "WEST"
+    ],
+    "representativeZone": "CENTRL"
+  },
+  "PACE": {
+    "code": "PACE",
+    "eiaCode": "PACE",
+    "name": "PacifiCorp East",
+    "type": "Utility",
+    "timezone": "America/Denver",
+    "hasPricing": false
+  },
+  "PACW": {
+    "code": "PACW",
+    "eiaCode": "PACW",
+    "name": "PacifiCorp West",
+    "type": "Utility",
+    "timezone": "America/Los_Angeles",
+    "hasPricing": false
+  },
+  "PGE": {
+    "code": "PGE",
+    "eiaCode": "PGE",
+    "name": "Portland General Electric",
+    "type": "Regional",
+    "timezone": "America/New_York",
+    "hasPricing": false
+  },
+  "PJM": {
+    "code": "PJM",
+    "eiaCode": "PJM",
+    "name": "PJM Interconnection",
+    "type": "ISO",
+    "timezone": "America/New_York",
+    "hasPricing": true,
+    "gridStatusDataset": "pjm_lmp_real_time_hourly",
+    "zones": [
+      "AEP",
+      "APS",
+      "ATSI",
+      "BGE",
+      "COMED",
+      "DAY",
+      "DEOK",
+      "DOM",
+      "DPL",
+      "DUQ",
+      "EKPC",
+      "JCPL",
+      "METED",
+      "PECO",
+      "PENELEC",
+      "PEPCO",
+      "PPL",
+      "PSEG",
+      "RECO"
+    ],
+    "representativeZone": "AEP"
+  },
+  "PNM": {
+    "code": "PNM",
+    "eiaCode": "PNM",
+    "name": "Public Service Company of New Mexico",
+    "type": "Regional",
+    "timezone": "America/New_York",
+    "hasPricing": false
+  },
+  "PSCO": {
+    "code": "PSCO",
+    "eiaCode": "PSCO",
+    "name": "Public Service Company of Colorado",
+    "type": "Utility",
+    "timezone": "America/Denver",
+    "hasPricing": false
+  },
+  "PSEI": {
+    "code": "PSEI",
+    "eiaCode": "PSEI",
+    "name": "Puget Sound Energy",
+    "type": "Utility",
+    "timezone": "America/New_York",
+    "hasPricing": false
+  },
+  "SC": {
+    "code": "SC",
+    "eiaCode": "SC",
+    "name": "South Carolina (SERC Region)",
+    "type": "Regional",
+    "timezone": "America/New_York",
+    "hasPricing": false
+  },
+  "SCEG": {
+    "code": "SCEG",
+    "eiaCode": "SCEG",
+    "name": "Dominion Energy South Carolina",
+    "type": "Utility",
+    "timezone": "America/New_York",
+    "hasPricing": false
+  },
+  "SCL": {
+    "code": "SCL",
+    "eiaCode": "SCL",
+    "name": "Seattle City Light",
+    "type": "Regional",
+    "timezone": "America/Los_Angeles",
+    "hasPricing": false
+  },
+  "SE": {
+    "code": "SE",
+    "eiaCode": "SE",
+    "name": "Southeast (SERC Region)",
+    "type": "Regional",
+    "timezone": "America/New_York",
+    "hasPricing": false
+  },
+  "SEC": {
+    "code": "SEC",
+    "eiaCode": "SEC",
+    "name": "Seminole Electric Cooperative",
+    "type": "Regional",
+    "timezone": "America/New_York",
+    "hasPricing": false
+  },
+  "SEPA": {
+    "code": "SEPA",
+    "eiaCode": "SEPA",
+    "name": "Southeastern Power Administration",
+    "type": "Utility",
+    "timezone": "America/New_York",
+    "hasPricing": false
+  },
+  "SOCO": {
+    "code": "SOCO",
+    "eiaCode": "SOCO",
+    "name": "Southern Company Services",
+    "type": "Utility",
+    "timezone": "America/New_York",
+    "hasPricing": false
+  },
+  "SPA": {
+    "code": "SPA",
+    "eiaCode": "SPA",
+    "name": "Southwestern Power Administration",
+    "type": "Regional",
+    "timezone": "America/New_York",
+    "hasPricing": false
+  },
+  "SRP": {
+    "code": "SRP",
+    "eiaCode": "SRP",
+    "name": "Salt River Project",
+    "type": "Regional",
+    "timezone": "America/New_York",
+    "hasPricing": false
+  },
+  "SW": {
+    "code": "SW",
+    "eiaCode": "SW",
+    "name": "Southwest (WECC Region)",
+    "type": "Regional",
+    "timezone": "America/New_York",
+    "hasPricing": false
+  },
+  "SPP": {
+    "code": "SPP",
+    "eiaCode": "SWPP",
+    "name": "Southwest Power Pool",
+    "type": "ISO",
+    "timezone": "America/Chicago",
+    "hasPricing": true,
+    "gridStatusDataset": "spp_lmp_real_time_5_min",
+    "zones": [
+      "SWPP_OKGE_HUB",
+      "SWPP_SPS_NRTH_HUB",
+      "SWPP_WR_HUB"
+    ],
+    "representativeZone": "SPP.SPPSYSTEM"
+  },
+  "TAL": {
+    "code": "TAL",
+    "eiaCode": "TAL",
+    "name": "City of Tallahassee",
+    "type": "Regional",
+    "timezone": "America/New_York",
+    "hasPricing": false
+  },
+  "TEC": {
+    "code": "TEC",
+    "eiaCode": "TEC",
+    "name": "Tampa Electric Company",
+    "type": "Regional",
+    "timezone": "America/New_York",
+    "hasPricing": false
+  },
+  "TEN": {
+    "code": "TEN",
+    "eiaCode": "TEN",
+    "name": "Tennessee (SERC Region)",
+    "type": "Regional",
+    "timezone": "America/New_York",
+    "hasPricing": false
+  },
+  "TEPC": {
+    "code": "TEPC",
+    "eiaCode": "TEPC",
+    "name": "Tucson Electric Power Company",
+    "type": "Utility",
+    "timezone": "America/New_York",
+    "hasPricing": false
+  },
+  "TEX": {
+    "code": "TEX",
+    "eiaCode": "TEX",
+    "name": "Texas (ERCOT Region)",
+    "type": "Regional",
+    "timezone": "America/New_York",
+    "hasPricing": false
+  },
+  "TIDC": {
+    "code": "TIDC",
+    "eiaCode": "TIDC",
+    "name": "Turlock Irrigation District",
+    "type": "Utility",
+    "timezone": "America/Los_Angeles",
+    "hasPricing": false
+  },
+  "TPWR": {
+    "code": "TPWR",
+    "eiaCode": "TPWR",
+    "name": "City of Tacoma Public Utilities",
+    "type": "Utility",
+    "timezone": "America/Denver",
+    "hasPricing": false
+  },
+  "TVA": {
+    "code": "TVA",
+    "eiaCode": "TVA",
+    "name": "Tennessee Valley Authority",
+    "type": "Regional",
+    "timezone": "America/New_York",
+    "hasPricing": false
+  },
+  "US48": {
+    "code": "US48",
+    "eiaCode": "US48",
+    "name": "United States Lower 48",
+    "type": "Regional",
+    "timezone": "America/New_York",
+    "hasPricing": false
+  },
+  "WACM": {
+    "code": "WACM",
+    "eiaCode": "WACM",
+    "name": "Western Area Power Administration - Rocky Mountain",
+    "type": "Utility",
+    "timezone": "America/New_York",
+    "hasPricing": false
+  },
+  "WALC": {
+    "code": "WALC",
+    "eiaCode": "WALC",
+    "name": "Western Area Power Administration - Desert Southwest",
+    "type": "Utility",
+    "timezone": "America/New_York",
+    "hasPricing": false
+  },
+  "WAUW": {
+    "code": "WAUW",
+    "eiaCode": "WAUW",
+    "name": "Western Area Power Administration - Upper Great Plains West",
+    "type": "Utility",
+    "timezone": "America/New_York",
+    "hasPricing": false
+  },
+  "WWA": {
+    "code": "WWA",
+    "eiaCode": "WWA",
+    "name": "NaturEner Wind Watch",
+    "type": "Regional",
+    "timezone": "America/New_York",
+    "hasPricing": false
+  },
+  "YAD": {
+    "code": "YAD",
+    "eiaCode": "YAD",
+    "name": "Alcoa Power Generating - Yadkin Division",
+    "type": "Regional",
+    "timezone": "America/New_York",
+    "hasPricing": false
+  }
+}

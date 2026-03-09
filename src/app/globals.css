@@ -1,0 +1,269 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/**
+ * Theme System:
+ * These CSS custom properties serve as SSR/fallback defaults.
+ * On client-side, src/lib/themes.ts overrides these values via applyTheme().
+ * To add new colors, update both this file AND themes.ts.
+ */
+:root {
+  /* Background Colors */
+  --bg-primary: #faf9f3;
+  --bg-secondary: #e2dedd;
+  
+  /* Text Colors */
+  --text-primary: #161516;
+  --text-secondary: #3e3e3e;
+  
+  /* Interactive Colors */
+  --interactive-primary: #2b8bd9;
+  --active: #bce3e7;
+  
+  /* Status Colors */
+  --alert: #e23404;
+  --message: #28cf7e;
+  
+  /* UI Utilities */
+  --border-subtle: rgba(0, 0, 0, 0.1);
+  --border-lighter: rgba(0, 0, 0, 0.05);
+  --shadow-subtle: rgba(0, 0, 0, 0.1);
+  
+  /* Fuel Mix Colors (12 types: 8 renewables + 4 consumables) */
+  /* Renewables */
+  --fuel-solar: #e5efee;
+  --fuel-wind: #d4e9e6;
+  --fuel-hydro: #a3d0cf;
+  --fuel-geothermal: #71c0bf;
+  --fuel-biomass: #88b2b4;
+  --fuel-batteries: #589797;
+  --fuel-imports: #204d46;
+  --fuel-other: #082926;
+  /* Consumables */
+  --fuel-coal: #cec8c9;
+  --fuel-gas: #ada6a6;
+  --fuel-oil: #796869;
+  --fuel-nuclear: #474040;
+  /* Charging/Storage Load */
+  --fuel-charging: #ea6924;
+  
+  /* Pricing Colors */
+  --price-lmp: #d44a0e;
+  --price-energy: #e8743f;
+  --price-congestion: #e89c79;
+  --price-loss: #f3e1c0;
+  
+  /* Legacy variables for backward compatibility */
+  --background: var(--bg-primary);
+  --foreground: var(--text-primary);
+}
+
+/* Dark theme (can be toggled with data-theme="dark" on html/body) */
+[data-theme="dark"] {
+  --bg-primary: #0a0f1a;
+  --bg-secondary: #1a1f2e;
+  --text-primary: #e5e7eb;
+  --text-secondary: #9ca3af;
+  
+  /* UI Utilities - lighter borders/shadows for dark mode */
+  --border-subtle: rgba(255, 255, 255, 0.1);
+  --border-lighter: rgba(255, 255, 255, 0.05);
+  --shadow-subtle: rgba(0, 0, 0, 0.3);
+  
+  /* Interactive and status colors remain the same in dark mode */
+  /* Fuel mix and pricing colors remain the same in dark mode */
+}
+
+body {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+/* Input placeholder colors */
+input::placeholder,
+textarea::placeholder {
+  color: var(--text-secondary);
+  opacity: 0.7;
+}
+
+/* Hide calendar icon from date input */
+input[type="date"]::-webkit-calendar-picker-indicator {
+  display: none !important;
+  -webkit-appearance: none;
+}
+
+input[type="date"]::-webkit-inner-spin-button,
+input[type="date"]::-webkit-clear-button {
+  display: none !important;
+  -webkit-appearance: none;
+}
+
+input[type="date"]::-webkit-datetime-edit-fields-wrapper {
+  padding: 0;
+}
+
+/* Firefox-specific date input calendar icon */
+input[type="date"]::-moz-calendar-picker-indicator {
+  display: none !important;
+  opacity: 0 !important;
+  width: 0 !important;
+  height: 0 !important;
+  position: absolute !important;
+  pointer-events: none !important;
+  visibility: hidden !important;
+}
+
+/* Remove all date input UI chrome */
+input[type="date"] {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  background: none;
+  background-image: none !important;
+}
+
+/* Additional Firefox-specific hiding using clip-path */
+@supports (-moz-appearance: none) {
+  input[type="date"]::-moz-calendar-picker-indicator {
+    clip-path: inset(100%);
+  }
+}
+
+@keyframes pulse-dash {
+  0%, 100% { opacity: 0.5; }
+  50% { opacity: 1; }
+}
+.pulse-dash {
+  animation: pulse-dash 1s infinite;
+}
+
+/* Portrait-only footer branding (hidden by default) */
+.portrait-footer-brand {
+  display: none;
+}
+
+/* Message component - full display by default, truncation only in portrait */
+.message-toggle {
+  display: none;
+}
+
+.message-container {
+  display: block;
+}
+
+.message-content {
+  display: inline;
+}
+
+/* Step 1: portrait media-query scaffold for targeted mobile overrides */
+@media (orientation: portrait) {
+  /* Step 2: hide mixfix brand in portrait. */
+  .mixfix-brand {
+    display: none;
+  }
+
+  /* Show portrait footer branding */
+  .portrait-footer-brand {
+    display: block;
+    text-align: center;
+    padding: 2rem 1.5rem 4rem 1.5rem;
+  }
+
+  /* Step 2: Message truncation with read more in portrait only */
+  .message-container {
+    display: flex;
+    align-items: baseline;
+    gap: 0.5rem;
+  }
+
+  .message-content {
+    flex: 1;
+    min-width: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .message-toggle {
+    display: inline-block;
+    flex-shrink: 0;
+    padding-left: 0.5rem;
+  }
+
+  /* Portrait tweak: tighten horizontal field spacing and keep each field <= 50%. */
+  .form-fields-group {
+    column-gap: 0;
+  }
+
+  .form-fields-group .form-field-block {
+    flex: 0 1 50%;
+    max-width: 50%;
+    min-width: 0;
+  }
+
+  .form-fields-group .form-field-shell,
+  .form-fields-group label {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .form-fields-group .form-field-shell {
+    width: 100%;
+  }
+
+  .form-fields-group input {
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  /* Convert dropdowns to horizontally-centered modals in portrait */
+  .form-field-block > div > .absolute {
+    position: fixed;
+    left: 50%;
+    transform: translateX(-50%);
+    width: calc(100vw - 2rem);
+    max-width: 400px;
+    min-width: 0;
+    max-height: 60vh;
+  }
+
+  /* Step 3: Extend only the chart full width in portrait. */
+  .chart-plot-area {
+    margin-left: -1.5rem;
+    margin-right: -1.5rem;
+  }
+
+  .chart-legend-area {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  /* Step 4: Show Pricing/Mix categories in a wrapping row on portrait. */
+  .legend-groups-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    align-items: flex-start;
+  }
+
+  .legend-group-block {
+    flex: 1 1 calc(33.333% - 0.5rem);
+    min-width: 0;
+  }
+
+  /* Step 5: Add breathing room between legend groups and Data Sources footer. */
+  .data-sources-footer {
+    margin-top: 2.25rem;
+  }
+
+  .legend-item-button {
+    background-color: transparent !important;
+    box-shadow: none !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+}
